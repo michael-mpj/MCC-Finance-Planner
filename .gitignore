@@ -55,4 +55,4 @@ coverage/
 # Firebase local
 .firebase/
 .firebaserc
-.env*
+.env*package-lock.json
